@@ -1,0 +1,219 @@
+# 💰 Clareia Meu Dindin
+
+## Sobre o projeto
+
+Este projeto nasceu durante um desafio da DIO com o objetivo de explorar o conceito de Vibe Coding, uma forma moderna de desenvolver soluções utilizando Inteligência Artificial como parceira de criação.
+
+Quando comecei o desafio, eu não queria criar apenas mais um aplicativo de finanças. Queria construir algo que realmente ajudasse pessoas que, assim como eu e tantas outras, já tentaram controlar o dinheiro várias vezes e acabaram desistindo por achar o processo complicado, cansativo ou difícil de manter.
+
+Foi daí que surgiu o **Clareia Meu Dindin**, um assistente financeiro inteligente pensado para organizar a vida financeira das pessoas de forma simples, através de conversas, áudios, fotos e comprovantes.
+
+---
+
+# 🚀 Como desenvolvi o projeto
+
+## 1. Comecei pela dor do usuário
+
+Antes mesmo de pensar em telas ou funcionalidades, parei para refletir sobre os problemas que as pessoas enfrentam quando tentam controlar suas finanças.
+
+Percebi algumas situações muito comuns:
+
+- Não saber para onde o dinheiro está indo.
+- Esquecer contas importantes.
+- Perder comprovantes.
+- Não conseguir manter planilhas atualizadas.
+- Baixar aplicativos financeiros e abandonar depois de poucos dias.
+
+Com isso em mente, defini que a solução deveria ser simples e natural de usar.
+
+---
+
+## 2. Utilizei o ChatGPT para estruturar a ideia
+
+Em vez de abrir o editor de código logo de início, comecei conversando com a IA.
+
+Usei o ChatGPT como se estivesse conversando com:
+
+- Um Product Manager.
+- Um UX Designer.
+- Um Arquiteto de Software.
+- Um Especialista em Negócios.
+
+Juntos fomos refinando a ideia.
+
+Criamos:
+
+- O conceito do produto.
+- O público-alvo.
+- As funcionalidades do MVP.
+- O modelo de monetização.
+- As estratégias de retenção.
+- A arquitetura inicial.
+- As regras de privacidade e LGPD.
+
+Durante esse processo, fui percebendo que cada conversa gerava novas ideias e melhorias para o projeto.
+
+---
+
+## 3. Construí um PRD completo utilizando IA
+
+Depois de validar a ideia, utilizei o ChatGPT para gerar um PRD (Product Requirements Document).
+
+Esse documento serviu como guia para todo o projeto.
+
+Nele defini:
+
+- O problema que seria resolvido.
+- A proposta de valor.
+- As funcionalidades prioritárias.
+- O fluxo do usuário.
+- A estratégia de crescimento.
+- O plano de monetização.
+
+Foi como criar o mapa do projeto antes de começar a construir.
+
+---
+
+## 4. Levei o projeto para o Lovable
+
+Com o conceito mais maduro, comecei a utilizar o Lovable.
+
+Ao invés de simplesmente pedir para ele criar telas aleatórias, utilizei os prompts que haviam sido refinados anteriormente no ChatGPT.
+
+Isso fez muita diferença na qualidade dos resultados.
+
+O processo funcionou assim:
+
+1. Eu pensava em uma melhoria.
+2. Refinava essa melhoria no ChatGPT.
+3. Transformava a ideia em um prompt mais completo.
+4. Aplicava no Lovable.
+5. Avaliava o resultado.
+6. Fazia ajustes novamente no ChatGPT.
+7. Voltava ao Lovable para atualizar.
+
+---
+
+## 5. Economizei créditos utilizando uma estratégia simples
+
+Como os créditos do Lovable são limitados, precisei tomar cuidado para não desperdiçá-los.
+
+Por isso, quase todo o trabalho de planejamento e refinamento aconteceu primeiro no ChatGPT.
+
+Somente depois que eu estava satisfeito com a funcionalidade proposta é que enviava o pedido para o Lovable.
+
+Essa abordagem me permitiu evoluir bastante o projeto sem consumir créditos desnecessariamente.
+
+Foi provavelmente um dos maiores aprendizados durante o desenvolvimento.
+
+---
+
+## 6. Conectei tudo ao GitHub
+
+Após iniciar o projeto no Lovable, conectei o repositório ao GitHub.
+
+Essa etapa foi importante porque permitiu:
+
+- Versionar as alterações.
+- Acompanhar a evolução do projeto.
+- Manter o código organizado.
+- Criar um histórico de desenvolvimento.
+
+Ter o GitHub conectado também trouxe uma experiência mais próxima do que encontramos em projetos reais.
+
+---
+
+## 7. Evolução das funcionalidades
+
+Conforme o projeto amadurecia, comecei a adicionar novas ideias.
+
+Entre elas:
+
+✅ Controle financeiro simplificado
+
+✅ Organização automática de receitas e despesas
+
+✅ Relatórios inteligentes
+
+✅ Alertas de contas a vencer
+
+✅ Upload de comprovantes
+
+✅ Armazenamento de documentos financeiros
+
+✅ Central para compartilhamento com contadores
+
+✅ Backup por e-mail
+
+✅ Estrutura para IA conversacional
+
+✅ Planejamento de metas financeiras
+
+✅ Recursos de privacidade e LGPD
+
+O projeto acabou evoluindo muito além da ideia inicial.
+
+---
+
+## 8. Pensei no produto como um negócio real
+
+Uma etapa que achei muito importante foi pensar na monetização desde o início.
+
+Por isso também criei uma conta no Asaas.
+
+A intenção foi estruturar uma futura integração para:
+
+- Assinaturas recorrentes.
+- Plano Premium.
+- Modelo SaaS.
+- Cobranças automatizadas.
+
+Isso me ajudou a enxergar o projeto não apenas como um exercício acadêmico, mas como um produto com potencial de mercado.
+
+---
+
+## 🎯 O que aprendi com este desafio
+
+Esse projeto me mostrou que desenvolver com IA não significa apertar um botão e receber tudo pronto.
+
+Na verdade, o resultado final depende muito da qualidade das perguntas que fazemos.
+
+Quanto melhor o contexto, mais alinhada a IA fica com o que queremos construir.
+
+Também aprendi que a IA é extremamente poderosa para acelerar pesquisas, validar ideias e transformar conceitos em protótipos funcionais.
+
+O papel do desenvolvedor continua sendo fundamental para tomar decisões, validar resultados e direcionar o produto.
+
+---
+
+## ✅ Resultado final
+
+Ao final do desafio consegui construir um MVP funcional do Clareia Meu Dindin.
+
+Mais do que criar telas, consegui transformar uma ideia em algo visual, navegável e com potencial de evolução futura.
+
+Foi uma experiência muito interessante porque mostrou, na prática, como ferramentas de IA podem acelerar o desenvolvimento de produtos digitais quando utilizadas de forma estratégica.
+
+---
+
+## 🔗 Links
+
+**Aplicação:**  
+https://clareiameudindin.lovable.app/
+
+**Repositório:**  
+(Adicionar link do GitHub)
+
+---
+
+## 💭 Reflexão Final
+
+Se alguém me perguntasse qual foi a maior lição deste projeto, eu diria que foi aprender a trabalhar junto com a Inteligência Artificial.
+
+Não utilizei a IA apenas para gerar código.
+
+Utilizei para organizar ideias, validar hipóteses, melhorar a experiência do usuário, estruturar funcionalidades e construir uma visão de produto.
+
+Foi a primeira vez que senti de forma tão clara que desenvolver não é apenas programar.
+
+É entender um problema, imaginar uma solução e usar todas as ferramentas disponíveis para transformá-la em realidade.
